@@ -1,0 +1,10 @@
+{
+  "name": "transcripts-queue-forwarder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240524.0",
+    "typescript": "^5.4.5"
+  }
+}
