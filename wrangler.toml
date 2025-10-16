@@ -1,0 +1,9 @@
+name = "transcripts-queue-forwarder"
+main = "src/index.ts"
+compatibility_date = "2024-05-23"
+
+[vars]
+WEBHOOK_URL = "https://webhook.site/eb68473e-3511-4808-a02a-4737c9636ac2"
+
+[[queues.consumers]]
+queue = "transcripts-queue"
